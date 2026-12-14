@@ -2,7 +2,7 @@
 export const clinic = {
   name: "CM Dental Care",
   slogan: "Tu clínica dental favorita",
-  city: "Juticalpa, Olancho, Honduras",
+  city: "Juticalpa, Olancho, Barrio el Campo, Una Cuadra al norte de Hospital San Francisco.",
   phone: "+50492446606", // reemplazar por el número real
   whatsapp: "+50492446606", // código de país + número, sin signos
   hours: "Lunes a viernes, 8:00 a. m. a 5:00 p. m.",

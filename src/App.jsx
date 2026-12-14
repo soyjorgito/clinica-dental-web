@@ -107,7 +107,18 @@ function Contact() {
       </div>
       <ul className="facts">
         {/* <li><b>Teléfono</b><a href={`tel:${clinic.phone.replace(/\s/g, "")}`}>{clinic.phone}</a></li> */}
-        <li><b>Dirección</b><span>{clinic.city}</span></li>
+        <li><b>Dirección</b><span>
+          <iframe
+            className="map"
+            title="Ubicación de CM Dental Care"
+            src={`https://www.google.com/maps?q=${encodeURIComponent(
+              "Hospital San Francisco, Juticalpa, Olancho, Honduras"
+            )}&output=embed`}
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+            allowFullScreen
+          />
+        </span></li>
         <li><b>Horario</b><span>{clinic.hours}</span></li>
       </ul>
     </section>
