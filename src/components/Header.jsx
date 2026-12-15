@@ -6,7 +6,7 @@ const Header = () => {
     return (
         <header className="top">
             <a className="brand" href="#inicio">
-                <img src="/logo.png" alt={clinic.name} />
+                src={`${import.meta.env.BASE_URL}logo.png`}
             </a>
             <nav>
                 <a href="#servicios">Servicios</a>
