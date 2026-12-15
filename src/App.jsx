@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
-import { clinic, images, services, schedule  } from "./data";
+import { clinic, images, services, social } from "./data";
 import Booking from "./Booking.jsx";
+import { FaFacebookF, FaInstagram, FaWhatsapp } from "react-icons/fa";
 
 const waLink = (msg) => `https://wa.me/${clinic.whatsapp}?text=${encodeURIComponent(msg)}`;
 
@@ -119,10 +120,29 @@ function Contact() {
             referrerPolicy="no-referrer-when-downgrade"
             allowFullScreen
           /><br></br>
-        {clinic.city}</span></li>
+          {clinic.city}</span></li>
         <li><b>Horario</b><span>{clinic.hours}</span></li>
+        <li><b>Síguenos</b><Social /></li>
       </ul>
     </section>
+  );
+}
+
+function Social() {
+  const redes = [
+    { nombre: "Facebook", url: social.facebook, Icon: FaFacebookF },
+    { nombre: "Instagram", url: social.instagram, Icon: FaInstagram }
+  ];
+  return (
+    <ul className="social">
+      {redes.map(({ nombre, url, Icon }) => (
+        <li key={nombre}>
+          <a href={url} target="_blank" rel="noreferrer" aria-label={nombre}>
+            <Icon aria-hidden="true" />
+          </a>
+        </li>
+      ))}
+    </ul>
   );
 }
 
@@ -136,7 +156,9 @@ export default function App() {
         <Booking />
         <Contact />
       </main>
-      <footer className="foot">© {new Date().getFullYear()} {clinic.name}. {clinic.slogan}.</footer>
+      <footer className="foot">© {new Date().getFullYear()} {clinic.name}. {clinic.slogan}.
+        <Social />
+      </footer>
       <a className="wa" href={waLink("Hola, quiero información.")} aria-label="Escribir por WhatsApp" target="_blank" rel="noreferrer">WhatsApp</a>
     </>
   );

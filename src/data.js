@@ -32,3 +32,9 @@ export const schedule = {
   workDays: [1, 2, 3, 4, 5, 6, 0],  
   slots: ["7:00 a. m.", "8:00 a. m.", "9:00 a. m.", "10:00 a. m.", "11:00 a. m.", "2:00 p. m.", "3:00 p. m.", "4:00 p. m."],
 };
+
+// Redes sociales
+export const social = {
+  facebook: "https://www.facebook.com/CMDentalCareHN",
+  instagram: "https://www.instagram.com/cmdentalcarehn",
+};
