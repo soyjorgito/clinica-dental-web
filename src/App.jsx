@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
-import { clinic, images, services } from "./data";
+import { clinic, images, services, schedule  } from "./data";
+import Booking from "./Booking.jsx";
 
 const waLink = (msg) => `https://wa.me/${clinic.whatsapp}?text=${encodeURIComponent(msg)}`;
 
@@ -47,7 +48,7 @@ function Hero() {
         <h1>{clinic.slogan}</h1>
         <p className="lead">Cuidamos tu sonrisa con atención cercana y tratamientos modernos, sin complicarte la consulta.</p>
         <div className="cta">
-          <a className="btn" href={waLink("Hola, quiero agendar una cita en CM Dental Care.")}>Agendar por WhatsApp</a>
+          <a className="btn" href="#agenda">Agendar por WhatsApp</a>
           <a className="btn ghost" href="#servicios">Ver servicios</a>
         </div>
       </div>
@@ -55,7 +56,7 @@ function Hero() {
         <div className="arch"><img src={images.hero} alt="Paciente sonriendo en la clínica" /></div>
         <div className="bubble b1 float" style={{ "--d": 46 }}><img src={images.floatA} alt="" /></div>
         <div className="bubble b2 float" style={{ "--d": -64 }}><img src={images.floatB} alt="" /></div>
-        <div className="tag float" style={{ "--d": 24 }}>Primera revisión sin compromiso</div>
+        <div className="tag float" style={{ "--d": 24 }}>¡Cuidar tus dientes Sí importa!</div>
       </div>
     </section>
   );
@@ -103,7 +104,7 @@ function Contact() {
       <div>
         <h2>Agenda tu cita</h2>
         <p className="sub">Escríbenos o llámanos y te confirmamos tu horario.</p>
-        <a className="btn" href={waLink("Hola, quiero agendar una cita en CM Dental Care.")}>Escribir por WhatsApp</a>
+        <a className="btn" href="#agenda">Escribir por WhatsApp</a>
       </div>
       <ul className="facts">
         {/* <li><b>Teléfono</b><a href={`tel:${clinic.phone.replace(/\s/g, "")}`}>{clinic.phone}</a></li> */}
@@ -117,8 +118,8 @@ function Contact() {
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
             allowFullScreen
-          />
-        </span></li>
+          /><br></br>
+        {clinic.city}</span></li>
         <li><b>Horario</b><span>{clinic.hours}</span></li>
       </ul>
     </section>
@@ -132,11 +133,11 @@ export default function App() {
       <main>
         <Hero />
         <Services />
-        {/* <BeforeAfter /> */}
+        <Booking />
         <Contact />
       </main>
       <footer className="foot">© {new Date().getFullYear()} {clinic.name}. {clinic.slogan}.</footer>
-      <a className="wa" href={waLink("Hola, quiero información.")} aria-label="Escribir por WhatsApp">WhatsApp</a>
+      <a className="wa" href={waLink("Hola, quiero información.")} aria-label="Escribir por WhatsApp" target="_blank" rel="noreferrer">WhatsApp</a>
     </>
   );
 }

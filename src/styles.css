@@ -71,7 +71,7 @@ h1, h2, h3 { font-family: var(--head); line-height: 1.05; letter-spacing: -0.02e
 .brand img { width: auto; height: 150px; }
 
 .map {
-  width: 400px;
+  width: 550px;
   height: 200px;
   border: 0;
   border-radius: 28px 28px 28px 6px;
@@ -80,7 +80,7 @@ h1, h2, h3 { font-family: var(--head); line-height: 1.05; letter-spacing: -0.02e
 
 .servicios-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: repeat(3, 1fr);
   gap: 1.2rem;
   margin-top: 2.5rem;
 }
@@ -123,3 +123,20 @@ h1, h2, h3 { font-family: var(--head); line-height: 1.05; letter-spacing: -0.02e
   .reveal { clip-path: none; }
 }
 
+.agenda { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; background: #fff; border: 2px solid var(--mint); border-radius: 28px 28px 28px 6px; padding: clamp(1.2rem, 3vw, 2rem); }
+.agenda label { display: block; font-weight: 700; margin: .8rem 0 .3rem; }
+.agenda select, .agenda input { width: 100%; padding: .7rem .9rem; border: 2px solid var(--mint); border-radius: 12px; font: inherit; background: #fff; color: inherit; }
+.agenda-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: .6rem; font-weight: 700; text-transform: capitalize; }
+.agenda-head button { border: 0; background: var(--mint); color: var(--ink); width: 36px; height: 36px; border-radius: 50%; font-size: 1.2rem; cursor: pointer; }
+.agenda-head button:disabled { opacity: .3; cursor: default; }
+.agenda-cal { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
+.agenda-dow { text-align: center; font-size: .8rem; opacity: .6; }
+.agenda-dia { border: 0; background: transparent; height: 40px; border-radius: 10px; font: inherit; color: inherit; cursor: pointer; }
+.agenda-dia:hover:not(:disabled) { background: var(--mint); }
+.agenda-dia:disabled { opacity: .3; cursor: default; }
+.agenda-horas { display: grid; grid-template-columns: repeat(auto-fill, minmax(105px, 1fr)); gap: 8px; }
+.agenda-hora { border: 2px solid var(--mint); background: #fff; color: inherit; border-radius: 12px; padding: .55rem; font: inherit; cursor: pointer; }
+.agenda-dia.sel, .agenda-hora.sel { background: var(--teal); color: #fff; border-color: var(--teal); }
+.agenda-nota { opacity: .7; }
+.agenda-error { color: #b3261e; min-height: 1.4rem; margin: .5rem 0; font-size: .95rem; }
+.agenda .btn { border: 0; cursor: pointer; font: inherit; font-weight: 700; width: 100%; }

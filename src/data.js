@@ -2,10 +2,10 @@
 export const clinic = {
   name: "CM Dental Care",
   slogan: "Tu clínica dental favorita",
-  city: "Juticalpa, Olancho, Barrio el Campo, Una Cuadra al norte de Hospital San Francisco.",
+  city: "Juticalpa, Barrio el Campo, Una Cuadra al norte de Hospital San Francisco.",
   phone: "+50492446606", // reemplazar por el número real
   whatsapp: "+50492446606", // código de país + número, sin signos
-  hours: "Lunes a viernes, 8:00 a. m. a 5:00 p. m.",
+  hours: "Lunes a viernes, 7:00 a. m. a 5:00 p. m.",
 };
 
 const img = (seed, w = 800, h = 900) => `https://images.unsplash.com/photo-1643660527071-52e37cf7c7ea?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D--`;
@@ -26,3 +26,9 @@ export const services = [
   { title: "Implantes", text: "Reponemos piezas perdidas con implantes firmes y de aspecto natural.", img: img("svc-implante") },
   { title: "Odontopediatría", text: "Atención amable para niños, para que visitar al dentista sea tranquilo.", img: img("svc-kids") },
 ];
+
+// Ajusta a los días y horas reales de la clínica.
+export const schedule = {
+  workDays: [1, 2, 3, 4, 5, 6, 0],  
+  slots: ["7:00 a. m.", "8:00 a. m.", "9:00 a. m.", "10:00 a. m.", "11:00 a. m.", "2:00 p. m.", "3:00 p. m.", "4:00 p. m."],
+};
