@@ -8,7 +8,8 @@ const Header = () => {
             <a className="brand" href="#inicio">
                 <img src={`${import.meta.env.BASE_URL}logo.png`} alt={clinic.name} />
             </a>
-            <nav>
+            
+            <nav> 
                 <a href="#servicios">Servicios</a>
                 <a href="#agenda">Agendar</a>
                 <a href="#contacto">Contacto</a>
