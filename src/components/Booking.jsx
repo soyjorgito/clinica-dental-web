@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { clinic, services, schedule } from "./data";
+import { clinic, services, schedule } from "../data/data";
 
 const DOW = ["L", "M", "M", "J", "V", "S", "D"];
 const waLink = (msg) => `https://wa.me/${clinic.whatsapp}?text=${encodeURIComponent(msg)}`;

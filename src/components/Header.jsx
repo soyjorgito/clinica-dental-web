@@ -1,0 +1,21 @@
+import react from "react";
+import { Link } from "react-router-dom";
+import { clinic } from "../data/data.js";
+
+const Header = () => {
+    return (
+        <header className="top">
+            <a className="brand" href="#inicio">
+                <img src="/logo.png" alt={clinic.name} />
+            </a>
+            <nav>
+                <a href="#servicios">Servicios</a>
+                <a href="#agenda">Agendar</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+            <a className="btn small" href={`tel:${clinic.phone.replace(/\s/g, "")}`}>Llamar</a>
+        </header>
+    );
+}
+
+export default Header;
