@@ -6,3 +6,5 @@ export default defineConfig(
         base: '/cm_dental_care/'
 
     });
+
+    //hola
