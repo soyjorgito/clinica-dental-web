@@ -1,12 +1,13 @@
 import react from "react";
-import { Link } from "react-router-dom";
 import { clinic } from "../data/data.js";
+import { TbDental } from "react-icons/tb";
 
 const Header = () => {
     return (
         <header className="top">
             <a className="brand" href="#inicio">
-                <img src={`${import.meta.env.BASE_URL}logo.png`} alt={clinic.name} />
+                {/* <img src={`${import.meta.env.BASE_URL}logo.png`} alt={clinic.name} /> */}
+                <TbDental  aria-hidden="true" size={30} />
             </a>
             
             <nav> 

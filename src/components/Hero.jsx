@@ -13,13 +13,9 @@ const Hero = () => {
     return (
         <section className="hero" id="inicio" ref={ref} onMouseMove={onMove}>
             <div className="hero-text">
-                <p className="place">{clinic.city}</p>
                 <h1>{clinic.slogan}</h1>
                 <p className="lead">Cuidamos tu sonrisa con atención cercana y tratamientos modernos, sin complicarte la consulta.</p>
-                <div className="cta">
-                    <a className="btn" href="#agenda">Agendar por WhatsApp</a>
-                    <a className="btn ghost" href="#servicios">Ver servicios</a>
-                </div>
+
             </div>
             <div className="collage">
                 <div className="arch"><img src={images.hero} alt="Paciente sonriendo en la clínica" /></div>
