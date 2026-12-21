@@ -2,8 +2,9 @@ import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 export default defineConfig(
     {
-        plugins: [react()],
-        base: '/clinica_dental/'
+        base: '/clinica_dental/',
+        plugins: [react()]
+        
 
     });
 
